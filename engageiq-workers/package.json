@@ -1,0 +1,24 @@
+{
+  "name": "mailvex-workers",
+  "version": "1.0.0",
+  "description": "Mailvex Workers - Distributed Node.js worker infrastructure",
+  "type": "module",
+  "main": "src/workers.js",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/workers.js",
+    "dev": "node --watch src/workers.js",
+    "test": "node --test test/**/*.test.js",
+    "check": "node --check src/workers.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-ses": "^3.1053.0",
+    "@aws-sdk/client-sesv2": "^3.1053.0",
+    "ioredis": "^5.10.1",
+    "nats": "^2.29.3",
+    "pg": "^8.13.1",
+    "prom-client": "^15.1.3"
+  }
+}
