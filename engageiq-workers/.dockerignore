@@ -1,0 +1,13 @@
+.git
+.env
+.env.*
+!.env.example
+node_modules
+graphify-out
+docs
+test
+scripts
+*.log
+.DS_Store
+.vscode
+.idea
